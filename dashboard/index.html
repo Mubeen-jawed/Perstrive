@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meta Ads Monitor — Perstrive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="logo">P</div>
+    <div class="nav-item active" data-view="overview" title="Overview">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+    </div>
+    <div class="nav-item" data-view="accounts" title="Accounts">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 16l4-8 4 4 4-6"/></svg>
+    </div>
+    <div class="nav-item" data-view="alerts" title="Alerts">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+    </div>
+  </nav>
+
+  <div class="main">
+    <header>
+      <div class="header-left">
+        <h1>Meta Ads Monitor</h1>
+        <span class="subtitle">Perstrive</span>
+      </div>
+      <div class="header-right">
+        <div class="date-badge" id="dateBadge">Last 7 days</div>
+        <div class="refresh-info" id="lastRefresh">Loading...</div>
+      </div>
+    </header>
+
+    <!-- Overview Section -->
+    <section id="viewOverview">
+      <div class="metric-cards" id="metricCards"></div>
+      <!-- AI Insights Panel -->
+      <div class="ai-insights-panel" id="aiInsightsPanel"></div>
+
+      <div class="charts-grid">
+        <div class="chart-panel">
+          <div class="chart-header">
+            <h3>Spend Trend</h3>
+            <span class="chart-total" id="spendChartTotal"></span>
+          </div>
+          <canvas id="chartSpend"></canvas>
+        </div>
+        <div class="chart-panel">
+          <div class="chart-header">
+            <h3>CPM Trend</h3>
+            <span class="chart-total" id="cpmChartAvg"></span>
+          </div>
+          <canvas id="chartCpm"></canvas>
+        </div>
+        <div class="chart-panel">
+          <div class="chart-header">
+            <h3>Cost per Lead Trend</h3>
+            <span class="chart-total" id="cplChartAvg"></span>
+          </div>
+          <canvas id="chartCpl"></canvas>
+        </div>
+        <div class="chart-panel">
+          <div class="chart-header">
+            <h3>Impressions &amp; Clicks</h3>
+            <span class="chart-total" id="imprChartTotal"></span>
+          </div>
+          <canvas id="chartImprClicks"></canvas>
+        </div>
+      </div>
+
+      <div class="table-section">
+        <div class="table-header">
+          <h3>Account Performance</h3>
+          <div class="table-controls">
+            <input type="text" id="searchInput" placeholder="Search accounts..." class="search-input" />
+            <select id="sortSelect" class="sort-select">
+              <option value="spend">Sort by Spend</option>
+              <option value="cpl">Sort by CPL</option>
+              <option value="cpm">Sort by CPM</option>
+              <option value="conversions">Sort by Results</option>
+              <option value="ctr">Sort by CTR</option>
+              <option value="change_spend">Sort by Spend Change</option>
+              <option value="health">Sort by Health Score</option>
+              <option value="churn">Sort by Churn Risk</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Account</th>
+                <th>Spend</th>
+                <th>Impressions</th>
+                <th>Clicks</th>
+                <th>CTR</th>
+                <th>CPM</th>
+                <th>CPC</th>
+                <th>Results</th>
+                <th>CPL</th>
+                <th>Reach</th>
+                <th>Freq</th>
+                <th>Health</th>
+                <th>Risk</th>
+              </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+        <div class="table-footer" id="tableFooter"></div>
+      </div>
+    </section>
+
+    <!-- Account Detail Overlay -->
+    <div class="overlay" id="overlay">
+      <div class="detail-panel" id="detailPanel"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

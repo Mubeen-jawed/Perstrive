@@ -1,0 +1,163 @@
+{
+  "_readme": "Tracked Meta ad accounts for the spike-check scheduled task and the dashboard. ALL accounts from the Pipeboard connection are tracked. Add/remove entries freely ('id' must be the 'act_...' form). 'spike_multiplier' optionally overrides the default (1.4 = alert when CPM/CPC/cost-per-result is 40% above trailing baseline). 'min_spend_guard' optionally overrides the default $100 last-7d spend floor below which an account is shown but never alerted on.",
+  "defaults": {
+    "spike_multiplier": 1.4,
+    "min_spend_guard": 100,
+    "baseline_window": 5,
+    "baseline_min_samples": 2
+  },
+  "accounts": [
+    {
+      "id": "act_1810799009306944",
+      "name": "Perstrive - Agency"
+    },
+    {
+      "id": "act_425669996434018",
+      "name": "Titan Coatings Utah - Perstrive"
+    },
+    {
+      "id": "act_689373596377873",
+      "name": "Epoxy Bros Inc - Perstrive"
+    },
+    {
+      "id": "act_949814429413015",
+      "name": "Project X Concrete Coatings - Perstrive"
+    },
+    {
+      "id": "act_1284088462475922",
+      "name": "FloorMods - Perstrive"
+    },
+    {
+      "id": "act_3609386412627047",
+      "name": "Lifetime Green Coatings Phoenix AZ - Perstrive"
+    },
+    {
+      "id": "act_627891882659581",
+      "name": "Granite Garage Floors Phoenix East Valley - Perstrive"
+    },
+    {
+      "id": "act_1356553514895005",
+      "name": "Jet Flooring - Perstrive"
+    },
+    {
+      "id": "act_986140309310207",
+      "name": "Oasis Landscaping of Florida - Perstrive"
+    },
+    {
+      "id": "act_214842984583541",
+      "name": "Legacy Flooring And Epoxy - Perstrive"
+    },
+    {
+      "id": "act_208978398562131",
+      "name": "Dynamic Floor Coatings - Perstrive"
+    },
+    {
+      "id": "act_804815981386462",
+      "name": "LYNX Concrete Coatings - Perstrive"
+    },
+    {
+      "id": "act_1215362213189691",
+      "name": "Platinum Property Service - Perstrive"
+    },
+    {
+      "id": "act_1347891292751111",
+      "name": "Archway Coatings - Perstrive"
+    },
+    {
+      "id": "act_601172448876583",
+      "name": "Select Coatings - Perstrive"
+    },
+    {
+      "id": "act_835671574767308",
+      "name": "Royale Resins - Perstrive"
+    },
+    {
+      "id": "act_278959004835856",
+      "name": "The Garage Floor Company Nashville - Perstrive"
+    },
+    {
+      "id": "act_786961499808192",
+      "name": "Garage Kings Of Columbus GA - Perstrive"
+    },
+    {
+      "id": "act_752052780079881",
+      "name": "RFC Floors - Perstrive"
+    },
+    {
+      "id": "act_678663604330886",
+      "name": "Veteran's Painting - Perstrive"
+    },
+    {
+      "id": "act_211354088655229",
+      "name": "Next Level Epoxy Flooring & Concrete Staining - Perstrive"
+    },
+    {
+      "id": "act_718315683520657",
+      "name": "Select Painting  - Perstrive"
+    },
+    {
+      "id": "act_1757750574709003",
+      "name": "OPEN - Perstrive"
+    },
+    {
+      "id": "act_405850568766158",
+      "name": "V&V Epoxy Solutions LLC - Perstrive"
+    },
+    {
+      "id": "act_1150465216113023",
+      "name": "Garage Force of Columbus NE - Perstrive"
+    },
+    {
+      "id": "act_672823601519054",
+      "name": "Sleek Surfaces - Perstrive"
+    },
+    {
+      "id": "act_1044965823231886",
+      "name": "Diamond Flooring - Perstrive"
+    },
+    {
+      "id": "act_999002925069935",
+      "name": "Factory 1 High Performance Coatings - Perstrive"
+    },
+    {
+      "id": "act_1096916408318340",
+      "name": "Patriot Coatings Denver - Perstrive"
+    },
+    {
+      "id": "act_1262703537997368",
+      "name": "Floor Warriors - Perstrive"
+    },
+    {
+      "id": "act_1112609366417817",
+      "name": "Lone Star Surface Pros - Perstrive"
+    },
+    {
+      "id": "act_1100408107944951",
+      "name": "Paint & Co - Perstrive"
+    },
+    {
+      "id": "act_710523194489087",
+      "name": "MSC Epoxy Floors  -  Perstrive"
+    },
+    {
+      "id": "act_929084258852324",
+      "name": "First Class Epoxy - Perstrive"
+    },
+    {
+      "id": "act_1109077460242222",
+      "name": "Patriot Coatings Huntsville - Perstrive"
+    },
+    {
+      "id": "act_2524017827809252",
+      "name": "CARDS Holding - Perstrive"
+    },
+    {
+      "id": "act_804068654882346",
+      "name": "Allied Coatings - Perstrive"
+    },
+    {
+      "id": "act_997941918022132",
+      "name": "GarageExperts of Wichita - Perstrive"
+    }
+  ]
+}

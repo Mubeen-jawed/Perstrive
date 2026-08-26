@@ -1,0 +1,19 @@
+{
+  "name": "perstrive-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live monitoring dashboard for Perstrive concrete coating Meta Ads accounts",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "poll": "node -e \"require('./poller').pollAll().then(() => process.exit(0)).catch(e => { console.error(e); process.exit(1); })\""
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "js-yaml": "^4.1.0",
+    "node-cron": "^3.0.3"
+  }
+}

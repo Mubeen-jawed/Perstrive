@@ -1,0 +1,75 @@
+defaults:
+  cpl_target: 35.00
+  conversion_event: auto   # "auto" tries onsite_web_lead → fb_pixel_lead → lead_grouped → lead → purchase
+  poll_interval_minutes: 60
+
+clients:
+  - name: "Dynamic Floor Coatings"
+    ad_account_id: "act_208978398562131"
+    cpl_target: 35.00
+    status: active
+
+  - name: "Platinum Property Service"
+    ad_account_id: "act_1215362213189691"
+    cpl_target: 35.00
+    status: active
+
+  - name: "Select Coatings"
+    ad_account_id: "act_601172448876583"
+    cpl_target: 35.00
+    status: active
+
+  - name: "Garage Kings Of Columbus GA"
+    ad_account_id: "act_786961499808192"
+    cpl_target: 35.00
+    status: active
+
+  - name: "Lone Star Surface Pros"
+    ad_account_id: "act_1112609366417817"
+    cpl_target: 35.00
+    status: active
+
+  - name: "Houston Epoxy Installers"
+    ad_account_id: "act_382977067881551"
+    cpl_target: 35.00
+    status: active
+
+  - name: "GarageExperts of Wichita"
+    ad_account_id: "act_997941918022132"
+    cpl_target: 35.00
+    status: active
+
+  - name: "Iron Horse Wood and Metal Works"
+    ad_account_id: "act_729579926465941"
+    cpl_target: 35.00
+    status: active
+
+  - name: "GoEpoxy SC"
+    ad_account_id: "act_822425533927445"
+    cpl_target: 35.00
+    status: active
+
+  - name: "Garage Kings NJ"
+    ad_account_id: "act_1132382147785831"
+    cpl_target: 35.00
+    status: active
+
+  - name: "NEP"
+    ad_account_id: "act_374672639936538"
+    cpl_target: 35.00
+    status: active
+
+  - name: "Garage Force of Lake Conroe"
+    ad_account_id: "act_755255383804992"
+    cpl_target: 35.00
+    status: active
+
+  - name: "Garage Force of El Paso"
+    ad_account_id: "act_387001507390223"
+    cpl_target: 35.00
+    status: active
+
+  - name: "Premier Floor Restoration"
+    ad_account_id: "act_1638669763585463"
+    cpl_target: 35.00
+    status: active

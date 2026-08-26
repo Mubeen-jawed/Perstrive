@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Perstrive Monitor</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+</head>
+<body>
+
+  <!-- Auth Gate -->
+  <div id="authGate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-logo">P</div>
+      <h1 class="auth-title">Perstrive Monitor</h1>
+      <p class="auth-sub">Concrete coating ads performance</p>
+      <form id="authForm" class="auth-form">
+        <input type="password" id="authPassword" class="auth-input" placeholder="Password" autocomplete="current-password" autofocus>
+        <button type="submit" class="auth-btn">Sign in</button>
+        <p id="authError" class="auth-error"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Dashboard -->
+  <div id="dashboard" class="dashboard hidden">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <span class="header-badge">PERFORMANCE MONITOR</span>
+        <h1 class="header-title">CPL spike <span class="accent">monitor.</span></h1>
+        <p class="header-sub" id="headerSub"></p>
+      </div>
+      <div class="header-right">
+        <button id="refreshBtn" class="btn-icon" title="Refresh data">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.65 2.35A7.96 7.96 0 0 0 8 0C3.58 0 0 3.58 0 8s3.58 8 8 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0 1 8 14 6 6 0 1 1 8 2c1.66 0 3.14.69 4.22 1.78L9 7h7V0l-2.35 2.35z" fill="currentColor"/></svg>
+        </button>
+        <button id="logoutBtn" class="btn-ghost">Sign out</button>
+      </div>
+    </header>
+
+    <!-- KPI Cards -->
+    <div class="kpi-row" id="kpiRow">
+      <div class="kpi-card">
+        <div class="kpi-label">Active accounts</div>
+        <div class="kpi-value" id="kpiAccounts">--</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Total spend (7d)</div>
+        <div class="kpi-value" id="kpiSpend">--</div>
+        <div class="kpi-change" id="kpiSpendChange"></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Total leads (7d)</div>
+        <div class="kpi-value" id="kpiLeads">--</div>
+        <div class="kpi-change" id="kpiLeadsChange"></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Blended CPL</div>
+        <div class="kpi-value" id="kpiCpl">--</div>
+        <div class="kpi-change" id="kpiCplChange"></div>
+      </div>
+      <div class="kpi-card kpi-alert">
+        <div class="kpi-label">Churn risk</div>
+        <div class="kpi-value" id="kpiChurn">--</div>
+        <div class="kpi-sublabel">accounts flagged</div>
+      </div>
+    </div>
+
+    <!-- Alert Banners -->
+    <div id="alertsContainer" class="alerts-container"></div>
+
+    <!-- Section Title + Filters -->
+    <div class="section-header">
+      <h2 class="section-title">Account performance</h2>
+      <span class="section-hint">Click headers to sort</span>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filter-pills" id="filterPills">
+        <button class="pill active" data-filter="all">All</button>
+        <button class="pill" data-filter="red">Churn</button>
+        <button class="pill" data-filter="yellow">Watch</button>
+        <button class="pill" data-filter="green">Stable</button>
+      </div>
+      <div class="filter-right">
+        <input type="text" id="searchInput" class="search-input" placeholder="Search accounts...">
+        <select id="sortSelect" class="sort-select">
+          <option value="status">Sort by status</option>
+          <option value="spend">Sort by spend</option>
+          <option value="cpl">Sort by CPL</option>
+          <option value="leads">Sort by leads</option>
+          <option value="name">Sort by name</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Data Table (Desktop) -->
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th class="col-name">Account</th>
+            <th class="col-num sortable" data-sort="spend">Spend <span class="sort-arrow"></span></th>
+            <th class="col-num sortable" data-sort="leads">Leads <span class="sort-arrow"></span></th>
+            <th class="col-num sortable" data-sort="cpl">CPL <span class="sort-arrow"></span></th>
+            <th class="col-num">Prior CPL</th>
+            <th class="col-num">&Delta; CPL</th>
+            <th class="col-status-cell">Status</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+      <div id="tableEmpty" class="table-empty hidden">No accounts match your filters</div>
+    </div>
+
+    <!-- Mobile Card View -->
+    <div class="cards-grid" id="cardsGrid"></div>
+
+    <!-- Loading skeleton -->
+    <div id="loadingSkeleton" class="skeleton-wrap hidden">
+      <div class="skeleton-row"></div>
+      <div class="skeleton-row"></div>
+      <div class="skeleton-row"></div>
+    </div>
+  </div>
+
+  <!-- Detail Panel (slide-in) -->
+  <div id="detailOverlay" class="detail-overlay">
+    <div id="detailPanel" class="detail-panel"></div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
